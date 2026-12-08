@@ -48,6 +48,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "MATERIAL YOU",
+        "description": "MATERIAL YOU — blue widgets, rounded cards\nBlue widgets hold hours, minutes, seconds, steps and battery, with large type for the time. Free to take.\nCurrently supports Xiaomi Smart Band 10 / 11; Pro support coming later\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
